@@ -16,7 +16,7 @@ Smalot PDF Parser for TYPO3
    smalot/pdfparser
 
 :Version:
-   2.12.5
+   2.15.0
 
 :Description:
    Official Smalot PDF Parser library packaged for TYPO3 CMS. Reads and extracts text and metadata from PDF files.

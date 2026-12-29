@@ -1,6 +1,6 @@
 {
     "name": "smalot/pdfparser",
-    "version": "2.12.5",
+    "version": "2.15.0",
     "description": "Pdf parser library for TYPO3 CMS. Can read and extract information from pdf file.",
     "keywords": ["typo3", "PDF", "text", "parser", "parse", "extract"],
     "type": "typo3-cms-extension",
