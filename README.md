@@ -1,7 +1,7 @@
 # TYPO3 Smalot PDF Parser (`pdfparser`)
 
 [![TYPO3](https://img.shields.io/badge/TYPO3-11.5%20%7C%2012.4%20%7C%2013.4%20%7C%2014.x-orange.svg)](https://typo3.org/)
-[![PHP](https://img.shields.io/badge/PHP-8.1%20%7C%208.2%20%7C%208.3%20%7C%208.4-blue.svg)](https://php.net/)
+[![PHP](https://img.shields.io/badge/PHP-8.1%20%7C%208.2%20%7C%208.3%20%7C%208.4%20%7C%208.5-blue.svg)](https://php.net/)
 [![License](https://img.shields.io/badge/License-LGPL--3.0--or--later-green.svg)](LICENSE.txt)
 [![Extension Key](https://img.shields.io/badge/TER-pdfparser-brightgreen.svg)](https://extensions.typo3.org/extension/pdfparser)
 
@@ -43,7 +43,7 @@ If you are developing a TYPO3 extension that requires PDF parsing:
 **In `composer.json`:**
 ```json
 "require": {
-    "smalot/pdfparser": "^2.12"
+    "smalot/pdfparser": "^2.15"
 }
 ```
 
@@ -52,7 +52,7 @@ If you are developing a TYPO3 extension that requires PDF parsing:
 'constraints' => [
     'depends' => [
         'typo3' => '11.5.0-14.4.99',
-        'pdfparser' => '2.12.0-2.12.99',
+        'pdfparser' => '2.15.0-2.15.99',
     ],
 ],
 ```
