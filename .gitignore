@@ -18,7 +18,6 @@ debug*
 /tests/
 /dev-tools/
 /doc/
-/.github/
 
 # Upstream CI / Build Configs
 /.editorconfig

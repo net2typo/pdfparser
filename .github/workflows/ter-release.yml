@@ -1,0 +1,19 @@
+name: TER Release
+
+on:
+  push:
+    tags:
+      - '*'
+
+jobs:
+  ter-release:
+    name: Publish to TER
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Upload to TYPO3 Extension Repository
+        uses: tomasnorre/typo3-upload-ter@v4
+        with:
+          api-token: ${{ secrets.TYPO3_API_TOKEN }}
